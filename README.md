@@ -56,7 +56,7 @@ run_antt.bat
 Se estiver usando Git:
 
 ```powershell
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/Lipe-Maffra/antt-monitor.git
 cd "Tabela Frete ANTT"
 ```
 
