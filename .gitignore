@@ -1,0 +1,23 @@
+# Configuracao local
+.env
+.venv/
+env/
+venv/
+
+# Cache e arquivos temporarios do Python
+__pycache__/
+*.pyc
+
+# Saidas geradas pelo projeto
+runtime/
+logs/
+
+# Pastas de build
+build/
+dist/
+*.egg-info/
+
+# Cache de ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
