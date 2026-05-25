@@ -57,7 +57,7 @@ Se estiver usando Git:
 
 ```powershell
 git clone https://github.com/Lipe-Maffra/antt-monitor.git
-cd "Tabela Frete ANTT"
+cd antt-monitor
 ```
 
 Se voce baixou como `.zip`, basta extrair a pasta e abrir o terminal dentro dela.

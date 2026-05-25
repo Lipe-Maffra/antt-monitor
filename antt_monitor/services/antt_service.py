@@ -206,7 +206,9 @@ class ANTTService:
         stripped = raw_link.strip()
         parsed = self._parse_link_texto(stripped)
         if parsed:
-            return self._build_detalhar_atos_url(parsed, self.config.cod_modulo, self.config.cod_menu)
+            cod_modulo = fallback_cod_modulo or self.config.cod_modulo
+            cod_menu = fallback_cod_menu or self.config.cod_menu
+            return self._build_detalhar_atos_url(parsed, cod_modulo, cod_menu)
 
         full_link = urljoin(self.config.base_url, stripped)
         parsed_url = urlparse(full_link)
